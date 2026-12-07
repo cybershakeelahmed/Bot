@@ -1,0 +1,48 @@
+============================================================
+TAHIR TERMINAL - PRINT LIST
+Signal estimate hai. Profit ki guarantee nahi.
+Date: 2026-12-07 00:18
+Platform: Quotex | Direction: Both
+============================================================
+
+01.  TIME 00:19   USD/DZD (OTC)
+     SIGNAL: SKIP (NEWS)   Confidence: 95   Valid till: 00:20:00
+     Wajah: slot trend DOWN score -1 | candle size theek hai | news block hai | confidence 95 | session dead time hai (London/NY window se bahar); teen timeframe (1m/5m/15m) alag hain
+
+02.  TIME 00:21   USD/DZD (OTC)
+     SIGNAL: SKIP (NEWS)   Confidence: 85   Valid till: 00:22:00
+     Wajah: slot trend DOWN score -3 | candle size theek hai | news block hai | confidence 85 | session dead time hai (London/NY window se bahar); trend strength 17 kamzor hai; teen timeframe (1m/5m/15m) alag hain; extra votes (MACD/Bollinger/Stochastic/Pattern) majority against hai
+
+03.  TIME 00:24   USD/DZD (OTC)
+     SIGNAL: SKIP (NEWS)   Confidence: 85   Valid till: 00:25:00
+     Wajah: slot trend UP score 1 | candle size theek hai | news block hai | confidence 85 | session dead time hai (London/NY window se bahar); trend strength 24 kamzor hai; teen timeframe (1m/5m/15m) alag hain; 1m UP aur 5m DOWN alag hain
+
+04.  TIME 00:26   USD/DZD (OTC)
+     SIGNAL: SKIP (NEWS)   Confidence: 85   Valid till: 00:27:00
+     Wajah: slot trend DOWN score -1 | aakhri candle bahut bari hai | news block hai | confidence 85 | session dead time hai (London/NY window se bahar); teen timeframe (1m/5m/15m) alag hain; aakhri candle bahut bari hai
+
+05.  TIME 00:30   USD/DZD (OTC)
+     SIGNAL: SKIP (NEWS)   Confidence: 75   Valid till: 00:31:00
+     Wajah: slot trend DOWN score -1 | aakhri candle bahut choti hai | news block hai | confidence 75 | session dead time hai (London/NY window se bahar); teen timeframe (1m/5m/15m) alag hain; aakhri candle bahut choti hai; neeche lambi wick hai, DOWN roka gaya
+
+06.  TIME 00:33   USD/DZD (OTC)
+     SIGNAL: SKIP (NEWS)   Confidence: 80   Valid till: 00:34:00
+     Wajah: slot trend DOWN score -1 | aakhri candle bahut choti hai | news block hai | confidence 80 | session dead time hai (London/NY window se bahar); trend strength 11 kamzor hai; RSI divergence hai (price down, RSI up); teen timeframe (1m/5m/15m) alag hain; extra votes (MACD/Bollinger/Stochastic/Pattern) majority against hai; aakhri candle bahut choti hai
+
+07.  TIME 00:35   USD/DZD (OTC)
+     SIGNAL: SKIP (NEWS)   Confidence: 100   Valid till: 00:36:00
+     Wajah: slot trend DOWN score -3 | candle size theek hai | news block hai | confidence 100 | session dead time hai (London/NY window se bahar); trend strength 6 kamzor hai; teen timeframe (1m/5m/15m) alag hain
+
+08.  TIME 00:38   USD/DZD (OTC)
+     SIGNAL: SKIP (NEWS)   Confidence: 75   Valid till: 00:39:00
+     Wajah: slot trend DOWN score -1 | candle size theek hai | news block hai | confidence 75 | session dead time hai (London/NY window se bahar); trend strength 13 kamzor hai; teen timeframe (1m/5m/15m) alag hain; extra votes (MACD/Bollinger/Stochastic/Pattern) majority against hai
+
+09.  TIME 00:40   USD/DZD (OTC)
+     SIGNAL: SKIP (NEWS)   Confidence: 85   Valid till: 00:41:00
+     Wajah: slot trend UP score 1 | candle size theek hai | news block hai | confidence 85 | session dead time hai (London/NY window se bahar); trend strength 20 kamzor hai; teen timeframe (1m/5m/15m) alag hain; 1m UP aur 5m DOWN alag hain
+
+10.  TIME 00:44   USD/DZD (OTC)
+     SIGNAL: SKIP (NEWS)   Confidence: 75   Valid till: 00:45:00
+     Wajah: slot trend DOWN score -1 | candle size theek hai | news block hai | confidence 75 | session dead time hai (London/NY window se bahar); trend strength 11 kamzor hai; teen timeframe (1m/5m/15m) alag hain; asset movement flat hai
+
+============================================================

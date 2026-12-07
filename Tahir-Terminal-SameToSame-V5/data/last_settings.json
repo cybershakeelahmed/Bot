@@ -1,0 +1,19 @@
+{
+  "platform": "Quotex",
+  "market": "OTC",
+  "market_full": "OTC Market - Over-the-counter trading",
+  "martingale": "1 Step",
+  "martingale_full": "1 Steps Martingale - Conservative approach",
+  "period": "14 Days",
+  "period_days": 14,
+  "news": "Enabled",
+  "news_enabled": true,
+  "direction": "Both",
+  "direction_full": "Both Directions",
+  "assets": [
+    "USD/DZD (OTC)"
+  ],
+  "strategy": "Adaptive Strategy",
+  "strategy_full": "Adaptive Strategy - AI powered",
+  "count": 10
+}

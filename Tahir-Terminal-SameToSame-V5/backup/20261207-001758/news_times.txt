@@ -1,0 +1,12 @@
+# News times - ek line mein ek time, format HH:MM (24 ghante, PKT)
+# News Filter Enable ho to in times ke 15 minute ke andar wale
+# signals SKIP (NEWS) ho jayenge.
+# MANUAL SECTION: apni asal news timings yahan likhen.
+# Manual time sab pairs ko rokta hai. Neeche sirf example hain.
+# 14:30
+# 18:00
+
+# --- LIVE CALENDAR (auto) ---
+# Forex Factory High(+Medium option) impact, PKT times, fetched (bot khud likhega)
+# Format: HH:MM CURRENCY (currency wali news sirf us pair ko rokti hai)
+# Ye section har live generation par auto update hoti hai.

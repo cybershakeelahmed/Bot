@@ -1,0 +1,24 @@
+# News times - ek line mein ek time, format HH:MM (24 ghante, PKT)
+# News Filter Enable ho to in times ke 15 minute ke andar wale
+# signals SKIP (NEWS) ho jayenge.
+# MANUAL SECTION: apni asal news timings yahan likhen.
+# Manual time sab pairs ko rokta hai. Neeche sirf example hain.
+# 14:30
+# 18:00
+
+# --- LIVE CALENDAR (auto) ---
+# Forex Factory High(+Medium option) impact, PKT times, fetched 2026-12-07 00:18 PKT
+# Format: HH:MM CURRENCY (currency wali news sirf us pair ko rokti hai)
+00:00 USD
+00:30 USD
+06:00 NZD
+07:00 NZD
+08:30 AUD
+09:30 AUD
+12:00 GBP
+13:30 CHF
+14:00 CHF
+18:30 EUR
+18:30 USD
+19:45 CAD
+20:30 CAD

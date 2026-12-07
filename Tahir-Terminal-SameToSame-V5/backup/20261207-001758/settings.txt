@@ -1,0 +1,29 @@
+# Tahir Terminal V5 settings (key=value, ek line mein ek)
+# Martingale note ke liye base amount (unit). Sirf note hai, bot trade nahi lagata.
+base_amount=1
+# Session windows PKT (London/NY). Format: HH:MM-HH:MM,HH:MM-HH:MM
+session_windows=13:00-17:00,18:30-23:00
+# Volatility (ATR %) min/max. Is se bahar WAIT hoga.
+volatility_min=0.02
+volatility_max=0.60
+# Trend strength score (0-100) minimum.
+trend_min=25
+# Payout MANUAL entry hai (sir likhe). Khali = check off. Bot asal payout nahi janta.
+payout_percent=
+payout_min=70
+# Daily amount limit (0 = off). Aaj ke results x base_amount is se zyada ho to stop note.
+daily_amount_limit=0
+# Lagatar loss pause: kitne lagatar LOSS par kitne minute pause.
+loss_pause_count=2
+loss_pause_minutes=30
+# Medium news bhi block karni hai to on likhen (default off, sirf High).
+news_medium=off
+# Signal countdown beeps on/off.
+countdown=on
+# Excel export on/off (openpyxl na ho to CSV fallback).
+excel_export=on
+# Auto backup kitne rakhen.
+backup_keep=5
+
+# Chart photo reading on/off (chart/ folder ki screenshot parhta hai).
+chart_photo=on

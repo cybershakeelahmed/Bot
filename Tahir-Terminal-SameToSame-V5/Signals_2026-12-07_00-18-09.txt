@@ -1,0 +1,57 @@
+TAHIR TERMINAL - Generated Signals
+LIVE mode. Signal estimate hai.
+Date: 2026-12-07 00:18:09
+Platform: Quotex | Market: OTC
+Assets: USD/DZD (OTC)
+Strategy: Adaptive Strategy | Martingale: 1 Step | Period: 14 Days
+News Filter: Enabled | Direction: Both
+News Source: Live Calendar
+Chart Photo: Chart photo nahi mili, data se signal hai
+Data: Binance BTCUSDT live 1m x1000 + 5m x300 + 15m x200 (free public, proxy data)
+Analysis Score: -1 (RSI 28.0)
+Past check: past check estimate 49% (29/59) - ye guarantee nahi hai
+Martingale Step 1: next amount = 1 x 2^1 = 2 (sirf note hai, bot trade nahi lagata)
+
+01. 00:19 | USD/DZD (OTC) | SKIP (NEWS) | Confidence 95 | Valid till 00:20:00
+    Wajah: slot trend DOWN score -1 | candle size theek hai | news block hai | confidence 95 | session dead time hai (London/NY window se bahar); teen timeframe (1m/5m/15m) alag hain
+    Martingale Step 1: next amount = 1 x 2^1 = 2 (sirf note hai, bot trade nahi lagata) | confidence zyada hai
+    Checks: volatility 0.179% theek hai; trend strength 52 theek hai; breakout nahi hua (neutral); EMA fresh cross nahi hai
+02. 00:21 | USD/DZD (OTC) | SKIP (NEWS) | Confidence 85 | Valid till 00:22:00
+    Wajah: slot trend DOWN score -3 | candle size theek hai | news block hai | confidence 85 | session dead time hai (London/NY window se bahar); trend strength 17 kamzor hai; teen timeframe (1m/5m/15m) alag hain; extra votes (MACD/Bollinger/Stochastic/Pattern) majority against hai
+    Martingale Step 1: next amount = 1 x 2^1 = 2 (sirf note hai, bot trade nahi lagata) | confidence zyada hai
+    Checks: volatility 0.171% theek hai; trend strength 17 kamzor hai; breakout nahi hua (neutral); EMA fresh cross nahi hai
+03. 00:24 | USD/DZD (OTC) | SKIP (NEWS) | Confidence 85 | Valid till 00:25:00
+    Wajah: slot trend UP score 1 | candle size theek hai | news block hai | confidence 85 | session dead time hai (London/NY window se bahar); trend strength 24 kamzor hai; teen timeframe (1m/5m/15m) alag hain; 1m UP aur 5m DOWN alag hain
+    Martingale Step 1: next amount = 1 x 2^1 = 2 (sirf note hai, bot trade nahi lagata) | confidence zyada hai
+    Checks: volatility 0.140% theek hai; trend strength 24 kamzor hai; breakout nahi hua (neutral); EMA fresh cross nahi hai
+04. 00:26 | USD/DZD (OTC) | SKIP (NEWS) | Confidence 85 | Valid till 00:27:00
+    Wajah: slot trend DOWN score -1 | aakhri candle bahut bari hai | news block hai | confidence 85 | session dead time hai (London/NY window se bahar); teen timeframe (1m/5m/15m) alag hain; aakhri candle bahut bari hai
+    Martingale Step 1: next amount = 1 x 2^1 = 2 (sirf note hai, bot trade nahi lagata) | confidence zyada hai
+    Checks: volatility 0.171% theek hai; trend strength 35 theek hai; support break hua, DOWN confirm; EMA fresh cross nahi hai
+05. 00:30 | USD/DZD (OTC) | SKIP (NEWS) | Confidence 75 | Valid till 00:31:00
+    Wajah: slot trend DOWN score -1 | aakhri candle bahut choti hai | news block hai | confidence 75 | session dead time hai (London/NY window se bahar); teen timeframe (1m/5m/15m) alag hain; aakhri candle bahut choti hai; neeche lambi wick hai, DOWN roka gaya
+    Martingale Step 1: next amount = 1 x 2^1 = 2 (sirf note hai, bot trade nahi lagata) | confidence theek hai
+    Checks: volatility 0.221% theek hai; trend strength 77 theek hai; breakout nahi hua (neutral); EMA fresh cross nahi hai
+06. 00:33 | USD/DZD (OTC) | SKIP (NEWS) | Confidence 80 | Valid till 00:34:00
+    Wajah: slot trend DOWN score -1 | aakhri candle bahut choti hai | news block hai | confidence 80 | session dead time hai (London/NY window se bahar); trend strength 11 kamzor hai; RSI divergence hai (price down, RSI up); teen timeframe (1m/5m/15m) alag hain; extra votes (MACD/Bollinger/Stochastic/Pattern) majority against hai; aakhri candle bahut choti hai
+    Martingale Step 1: next amount = 1 x 2^1 = 2 (sirf note hai, bot trade nahi lagata) | confidence zyada hai
+    Checks: volatility 0.161% theek hai; trend strength 11 kamzor hai; breakout nahi hua (neutral); EMA fresh cross nahi hai
+07. 00:35 | USD/DZD (OTC) | SKIP (NEWS) | Confidence 100 | Valid till 00:36:00
+    Wajah: slot trend DOWN score -3 | candle size theek hai | news block hai | confidence 100 | session dead time hai (London/NY window se bahar); trend strength 6 kamzor hai; teen timeframe (1m/5m/15m) alag hain
+    Martingale Step 1: next amount = 1 x 2^1 = 2 (sirf note hai, bot trade nahi lagata) | confidence zyada hai
+    Checks: volatility 0.120% theek hai; trend strength 6 kamzor hai; breakout nahi hua (neutral); EMA fresh cross nahi hai
+08. 00:38 | USD/DZD (OTC) | SKIP (NEWS) | Confidence 75 | Valid till 00:39:00
+    Wajah: slot trend DOWN score -1 | candle size theek hai | news block hai | confidence 75 | session dead time hai (London/NY window se bahar); trend strength 13 kamzor hai; teen timeframe (1m/5m/15m) alag hain; extra votes (MACD/Bollinger/Stochastic/Pattern) majority against hai
+    Martingale Step 1: next amount = 1 x 2^1 = 2 (sirf note hai, bot trade nahi lagata) | confidence theek hai
+    Checks: volatility 0.124% theek hai; trend strength 13 kamzor hai; breakout nahi hua (neutral); EMA fresh cross nahi hai
+09. 00:40 | USD/DZD (OTC) | SKIP (NEWS) | Confidence 85 | Valid till 00:41:00
+    Wajah: slot trend UP score 1 | candle size theek hai | news block hai | confidence 85 | session dead time hai (London/NY window se bahar); trend strength 20 kamzor hai; teen timeframe (1m/5m/15m) alag hain; 1m UP aur 5m DOWN alag hain
+    Martingale Step 1: next amount = 1 x 2^1 = 2 (sirf note hai, bot trade nahi lagata) | confidence zyada hai
+    Checks: volatility 0.102% theek hai; trend strength 20 kamzor hai; breakout nahi hua (neutral); EMA fresh cross nahi hai
+10. 00:44 | USD/DZD (OTC) | SKIP (NEWS) | Confidence 75 | Valid till 00:45:00
+    Wajah: slot trend DOWN score -1 | candle size theek hai | news block hai | confidence 75 | session dead time hai (London/NY window se bahar); trend strength 11 kamzor hai; teen timeframe (1m/5m/15m) alag hain; asset movement flat hai
+    Martingale Step 1: next amount = 1 x 2^1 = 2 (sirf note hai, bot trade nahi lagata) | confidence theek hai
+    Checks: volatility 0.087% theek hai; trend strength 11 kamzor hai; breakout nahi hua (neutral); EMA fresh cross nahi hai
+
+Note: Trade signal time se 1 second pehle place karen.
+Bot khud trade nahi lagata. Signal estimate hai, profit ki guarantee nahi.

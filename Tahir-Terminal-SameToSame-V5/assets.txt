@@ -1,0 +1,26 @@
+# Editable asset list - ek line mein ek asset
+# Sach baat: Video mein screen par "Found 77 available assets" likha tha,
+# lekin poori 77 ki list scroll karke nahi dikhayi gayi thi.
+# Neeche pehle 14 wo hain jo video ki pehli screen par saaf parhe gaye thay.
+# Uske baad 6 wo hain jo video mein Quotex website ki side list mein dikhe thay.
+# Aap is file mein apne pairs add/remove kar sakte hain.
+USD/ARS (OTC)
+USD/DZD (OTC)
+USD/EGP (OTC)
+NZD/CAD (OTC)
+CAD/CHF (OTC)
+EUR/SGD (OTC)
+USD/PHP (OTC)
+USD/IDR (OTC)
+USD/ZAR (OTC)
+AUD/NZD (OTC)
+NZD/CHF (OTC)
+USD/PKR (OTC)
+EUR/CHF (OTC)
+AUD/CHF (OTC)
+USD/COP (OTC)
+AUD/JPY (OTC)
+EUR/CAD (OTC)
+GBP/USD (OTC)
+USD/MXN (OTC)
+USD/CHF (OTC)

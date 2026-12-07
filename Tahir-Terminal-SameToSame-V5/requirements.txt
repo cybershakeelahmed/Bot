@@ -1,0 +1,8 @@
+# Core bot ko koi extra library nahi chahiye. Sirf Python 3 chahiye.
+# Optional: arrow-key + spacebar menu ke liye questionary.
+# Install na ho to bot number+Enter menu se chalega.
+questionary>=2.0
+# Excel export ke liye (na ho to CSV fallback ban jata hai).
+openpyxl>=3.1
+# Chart photo reading ke liye (na ho to chart photo off, data se signal).
+Pillow>=10.0
