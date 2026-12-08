@@ -88,7 +88,10 @@ CHART PHOTO KAISE USE KAREN?
 
 TEST RUN (bina type kiye, sirf code check)
 ------------------------------------------
-Terminal mein likhen:
+Automated code tests chalane ke liye:
+  python -m unittest discover -s tests -v
+
+Terminal demo (fixed sample candles, live data nahi):
   python tahir_terminal_bot.py --test
 Ye video wali choices auto lega: Quotex, OTC, 1 Step Martingale,
 14 Days, News Enable, Both Directions, USD/DZD (OTC), Adaptive, 10 Signals.

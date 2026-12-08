@@ -94,7 +94,7 @@ def colorize_per_letter(text):
     return "".join(out)
 
 
-def banner():
+def banner(test_mode=False):
     # Design A Gold Premium: kala background, gold border, bara gold banner.
     w = 66
     print(f"{GOLD}  ┌{'─' * w}┐{RESET}")
@@ -109,7 +109,9 @@ def banner():
     print(f"{GOLD}  Premium Trading Terminal{RESET}")
     print(f"{WHITE}  TAHIR1 (LT0003){RESET}")
     print(f"{GOLD}  {now.strftime('%m/%d/%Y, %I:%M:%S %p')}{RESET}")
-    print(f"{GREEN}  LIVE mode. Signal estimate hai.{RESET}")
+    mode_line = "TEST MODE: sample data, live signal nahi." if test_mode else "LIVE mode. Signal estimate hai."
+    mode_color = YELLOW if test_mode else GREEN
+    print(f"{mode_color}  {mode_line}{RESET}")
     print(f"{GOLD}  {'─' * w}{RESET}")
 
 
@@ -536,7 +538,7 @@ def generate_signals(config, candles_1m, candles_5m, test_mode=False, candles_15
     return signals, meta
 
 
-def export_signals(signals, config, meta, source, past_check, base_amount):
+def export_signals(signals, config, meta, source, past_check, base_amount, test_mode=False):
     SIGNALS_DIR.mkdir(parents=True, exist_ok=True)
     stamp = datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
     fname = f"Signals_{stamp}.txt"
@@ -544,7 +546,8 @@ def export_signals(signals, config, meta, source, past_check, base_amount):
     mtg_steps = config["martingale"].split()[0]
     lines = []
     lines.append("TAHIR TERMINAL - Generated Signals")
-    lines.append("LIVE mode. Signal estimate hai.")
+    lines.append("TEST MODE: fixed sample data; not live signals." if test_mode
+                 else "LIVE mode. Signal estimate hai.")
     lines.append(f"Date: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
     lines.append(f"Platform: {config['platform']} | Market: {config['market']}")
     lines.append(f"Assets: {', '.join(config['assets'])}")
@@ -623,7 +626,7 @@ def record_results(signals, test_mode=False):
 def run_once(test_mode=False, forced_direction=None):
     settings = fc.load_settings(SETTINGS_FILE)
     backup_dir = fc.auto_backup(BASE_DIR, keep=fc._i(settings, "backup_keep", 5))
-    banner()
+    banner(test_mode=test_mode)
     if backup_dir and not test_mode:
         print(f"{CYAN}  Auto backup: backup/{backup_dir.name}{RESET}")
     use_last = False
@@ -914,7 +917,9 @@ def run_once(test_mode=False, forced_direction=None):
         if first_live:
             fc.countdown_beeps(first_live["dt"], test_mode=False, settings=settings)
 
-    path, root_copy = export_signals(signals, config, meta, source, past_check, base_amount)
+    path, root_copy = export_signals(
+        signals, config, meta, source, past_check, base_amount, test_mode=test_mode
+    )
     print(f"{GREEN}  {len(signals)} Signals exported to {root_copy.name}{RESET}")
     print(f"{CYAN}  (copy: signals/{path.name}){RESET}")
     print_path = rp.print_friendly_list(signals, config, BASE_DIR / "signals_print.txt")
@@ -931,7 +936,10 @@ def run_once(test_mode=False, forced_direction=None):
     print(f"{GREEN}{BOLD}  *** SIGNAL GENERATION COMPLETE ***{RESET}")
     print(f"{YELLOW}  Tip: Agar signal 17:40 ka hai to trade 17:39:59 par place karen (1 second pehle).{RESET}")
     print(f"{YELLOW}  Bot khud trade nahi lagata. Aap Quotex par khud UP/DOWN dabayenge.{RESET}")
-    print(f"{GREEN}  LIVE mode. Signal estimate hai.{RESET}")
+    if test_mode:
+        print(f"{YELLOW}  TEST MODE: sample data, live signal nahi.{RESET}")
+    else:
+        print(f"{GREEN}  LIVE mode. Signal estimate hai.{RESET}")
 
     record_results(signals, test_mode=test_mode)
     return 0
